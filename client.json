@@ -1,3 +1,16 @@
 {
-  "client_name": "tmp"
+  "client_id": "https://raw.githack.com/ARQ-Gabriel/ylc-oauth-client/main/client.json",
+  "client_name": "Your Life Choices Studio (Stranger)",
+  "redirect_uris": [
+    "http://localhost:14567/callback"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "flows voice_generation image_video_generation text_to_speech user_read speech_history_read"
 }
